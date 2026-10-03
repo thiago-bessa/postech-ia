@@ -1,0 +1,8 @@
+# Ignore environment variables
+.env
+
+# Ignore node dependency folders
+node_modules/
+
+# Ignore log files
+*.log
