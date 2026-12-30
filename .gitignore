@@ -1,8 +1,7 @@
-# Ignore environment variables
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Segredos
 .env
-
-# Ignore node dependency folders
-node_modules/
-
-# Ignore log files
-*.log
