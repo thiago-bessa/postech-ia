@@ -31,7 +31,7 @@ Cada seção corresponde a um agente e segue o mesmo formato: **pergunta → res
 
 ## Dados
 
-Dataset público [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (licença CC BY-NC-SA 4.0). Os CSVs usados já estão na pasta [`data/`](data/); a tabela de geolocalização ficou de fora porque não entra na análise. As tabelas se relacionam pelo código do pedido, do produto, do vendedor e do cliente:
+Dataset público [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (licença CC BY-NC-SA 4.0). Os CSVs estão na pasta [`data/`](data/). As tabelas se relacionam pelo código do pedido, do produto, do vendedor e do cliente:
 
 ![Esquema das tabelas do dataset Olist](docs/esquema_dados.png)
 
