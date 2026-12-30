@@ -1,4 +1,4 @@
-"""Análise dos dados da Olist: Tech Challenge Fase 1 (FIAP Pós-Tech, Agentes de IA).
+"""Análise dos dados da Olist: Tech Challenge (FIAP Pós-Tech, Agentes de IA).
 
 Lê os CSVs da pasta data/, mostra os números no terminal e salva os gráficos
 na pasta graficos/. A explicação de cada resultado está em ANALISE.md.

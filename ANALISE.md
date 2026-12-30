@@ -1,6 +1,6 @@
 # Análise de dados da Olist
 
-**FIAP Pós-Tech · Agentes de IA · Tech Challenge, Fase 1**
+**FIAP Pós-Tech · Agentes de IA · Tech Challenge**
 
 Esta análise usa dados reais da **Olist**, um marketplace brasileiro, com cerca de **100 mil pedidos feitos entre 2016 e 2018**.
 

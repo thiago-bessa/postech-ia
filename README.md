@@ -1,6 +1,6 @@
 # Olist — Agentes de IA
 
-**FIAP Pós-Tech · Agentes de IA · Tech Challenge — Fase 1**
+**FIAP Pós-Tech · Agentes de IA · Tech Challenge**
 
 Análise exploratória dos dados públicos do [Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (cerca de 100 mil pedidos de 2016 a 2018) para identificar problemas de negócio e justificar, com dados, a proposta de quatro agentes de IA.
 
